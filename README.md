@@ -1,13 +1,13 @@
 # BÀI THI THỰC HÀNH: GIAO DIỆN TIKTOK UI
 
-## 👤 Thông tin sinh viên
-- **Họ tên:** Nguyễn Văn A (Thay tên bạn)
-- **MSSV:** 12345678 (Thay MSSV bạn)
-- **Lớp:** K... (Thay tên lớp)
+## Thông tin sinh viên
+- **Họ tên:** Nguyễn Thị Hồng Nhung
+- **MSSV:** 23810340032
+- **Lớp:**D18CNPM5
 
 ---
 
-## 🚀 Hướng dẫn chạy project
+##  Hướng dẫn chạy project
 
 1. **Clone repository:**
    ```bash
@@ -20,13 +20,13 @@ npm install
 
 Ảnh chụp màn hình ứng dụng
 1. Màn hình Following
-![Uploading image.png…]()
+<img width="870" height="1883" alt="image" src="https://github.com/user-attachments/assets/13ecf1a8-6b93-4f35-a012-a9a13f54513e" />
 
 2. Màn hình For You
- ![Uploading image.png…]()
+ <img width="870" height="1883" alt="image" src="https://github.com/user-attachments/assets/1822510f-0483-4e7e-b6f4-e68b95ef0012" />
 
 4. Giao diện Comments (Modal)
-![Uploading image.png…]()
+<img width="870" height="1883" alt="image" src="https://github.com/user-attachments/assets/df6c35dc-51e4-4676-9359-e3e648aeb15b" />
 
 ### . Cách đưa lên GitHub (Các bước thực hiện)
 
